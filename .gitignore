@@ -1,0 +1,15 @@
+# Environment variables and secrets
+backend/.env
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/incidents.db
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Editor
+.vscode/
